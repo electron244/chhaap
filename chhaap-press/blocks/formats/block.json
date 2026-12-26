@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "chhaap/formats",
+	"version": "1.0.0",
+	"title": "Poster sizes",
+	"category": "media",
+	"icon": "download",
+	"description": "Every size of this post's poster, ready to download.",
+	"textdomain": "chhaap-press",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "chhaap-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

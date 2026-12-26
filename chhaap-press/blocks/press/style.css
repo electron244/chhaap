@@ -1,0 +1,187 @@
+.wp-block-chhaap-press {
+	--ink: var(--wp--preset--color--ink, #1b2a8f);
+	--panel: var(--wp--preset--color--panel, #fff);
+	--sheet: var(--wp--preset--color--sheet, #fff);
+	--rani: var(--wp--preset--color--rani, #d90f50);
+	display: grid;
+	grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+	gap: clamp(2rem, 6vw, 6rem);
+	align-items: center;
+}
+
+.chhaap-press-desk {
+	display: grid;
+	gap: 1.5rem;
+	justify-items: start;
+}
+
+.chhaap-press-desk h1 {
+	margin: 0 0 0.5rem;
+	font-size: clamp(2.7rem, 5.6vw, 5.5rem);
+}
+
+.chhaap-press-desk fieldset {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.chhaap-press-desk legend,
+.chhaap-press-line > span {
+	display: block;
+	margin-bottom: 0.5rem;
+	padding: 0;
+	font-weight: 600;
+}
+
+.chhaap-press-line {
+	display: block;
+	width: 100%;
+}
+
+.chhaap-press-line input {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.35em 0;
+	border: 0;
+	border-bottom: 4px solid currentcolor;
+	border-radius: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	font-size: clamp(1.4rem, 2.6vw, 2.1rem);
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.chhaap-press-line input:focus {
+	outline: none;
+	border-color: var(--rani);
+}
+
+.chhaap-press-papers,
+.chhaap-press-options,
+.chhaap-press-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.chhaap-press-desk input[type="radio"] {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.chhaap-press-papers label,
+.chhaap-press-options label {
+	position: relative;
+	cursor: pointer;
+}
+
+.chhaap-press-papers label > span:first-of-type {
+	display: block;
+	width: 3.1rem;
+	height: 3.1rem;
+	background: linear-gradient(135deg, var(--paper) 0 62%, var(--spot) 62% 81%, var(--key) 81%);
+	box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.14);
+}
+
+.chhaap-press-options label > span {
+	display: grid;
+	place-items: center;
+	min-height: 2.6rem;
+	padding: 0 0.85rem;
+	background: var(--panel);
+}
+
+.chhaap-press-options label:hover > span {
+	background: color-mix(in srgb, var(--ink) 16%, var(--panel));
+}
+
+.chhaap-press-options input:checked + span {
+	background: var(--ink);
+	color: var(--sheet);
+}
+
+.chhaap-press-papers input:checked + span,
+.chhaap-press-desk input[type="radio"]:focus-visible + span {
+	outline: 3px solid var(--ink);
+	outline-offset: 3px;
+}
+
+.chhaap-press-desk input[type="radio"]:focus-visible + span {
+	outline-color: var(--rani);
+}
+
+.chhaap-press-actions {
+	margin-top: 0.5rem;
+}
+
+.chhaap-press-actions button {
+	min-height: 3rem;
+	padding: 0 1.25rem;
+	border: 2px solid var(--ink);
+	border-radius: 0;
+	background: transparent;
+	color: var(--ink);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.chhaap-press-actions button:hover,
+.chhaap-press-actions .is-main {
+	background: var(--ink);
+	color: var(--sheet);
+}
+
+.chhaap-press-actions .is-main:hover {
+	border-color: var(--rani);
+	background: var(--rani);
+	color: #fff;
+}
+
+.chhaap-press-actions button:active {
+	transform: translateY(1px);
+}
+
+.chhaap-press-message {
+	margin: 0;
+}
+
+.chhaap-press-message:empty {
+	display: none;
+}
+
+.chhaap-press-bed {
+	display: grid;
+	place-items: center;
+	height: min(78vh, 780px);
+	min-height: 0;
+}
+
+.chhaap-press-bed img {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	height: auto;
+	max-height: min(78vh, 780px);
+	box-shadow: 0 1px 0 rgb(0 0 0 / 0.2), 0 30px 50px -30px rgb(20 20 70 / 0.55);
+}
+
+@media (max-width: 860px) {
+	.wp-block-chhaap-press {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.chhaap-press-bed {
+		order: -1;
+		height: 56vh;
+	}
+
+	.chhaap-press-bed img {
+		max-height: 56vh;
+	}
+}

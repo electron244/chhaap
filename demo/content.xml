@@ -1,0 +1,881 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+  <channel>
+<title>Chhaap</title>
+<link>https://chhaap.example</link>
+<description>Every post is a poster</description>
+<pubDate>Sat, 26 Dec 2026 09:38:37 +0000</pubDate>
+<language>en-US</language>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>https://chhaap.example</wp:base_site_url>
+<wp:base_blog_url>https://chhaap.example</wp:base_blog_url>
+<wp:author>
+  <wp:author_id>1</wp:author_id>
+  <wp:author_login>admin</wp:author_login>
+  <wp:author_email>hello@chhaap.example</wp:author_email>
+  <wp:author_display_name><![CDATA[Sidharth]]></wp:author_display_name>
+  <wp:author_first_name><![CDATA[]]></wp:author_first_name>
+  <wp:author_last_name><![CDATA[]]></wp:author_last_name>
+</wp:author>
+<wp:category>
+  <wp:term_id>1</wp:term_id>
+  <wp:category_nicename>uncategorized</wp:category_nicename>
+  <wp:category_parent/>
+  <wp:cat_name><![CDATA[Uncategorized]]></wp:cat_name>
+</wp:category>
+<wp:tag>
+  <wp:term_id>17</wp:term_id>
+  <wp:tag_slug>colour</wp:tag_slug>
+  <wp:tag_name><![CDATA[Colour]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>7</wp:term_id>
+  <wp:tag_slug>composition</wp:tag_slug>
+  <wp:tag_name><![CDATA[Composition]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>18</wp:term_id>
+  <wp:tag_slug>contrast</wp:tag_slug>
+  <wp:tag_name><![CDATA[Contrast]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>6</wp:term_id>
+  <wp:tag_slug>cropping</wp:tag_slug>
+  <wp:tag_name><![CDATA[Cropping]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>11</wp:term_id>
+  <wp:tag_slug>direction</wp:tag_slug>
+  <wp:tag_name><![CDATA[Direction]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>14</wp:term_id>
+  <wp:tag_slug>grids</wp:tag_slug>
+  <wp:tag_name><![CDATA[Grids]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>8</wp:term_id>
+  <wp:tag_slug>hierarchy</wp:tag_slug>
+  <wp:tag_name><![CDATA[Hierarchy]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>9</wp:term_id>
+  <wp:tag_slug>menus</wp:tag_slug>
+  <wp:tag_name><![CDATA[Menus]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>3</wp:term_id>
+  <wp:tag_slug>numbers</wp:tag_slug>
+  <wp:tag_name><![CDATA[Numbers]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>4</wp:term_id>
+  <wp:tag_slug>pattern</wp:tag_slug>
+  <wp:tag_name><![CDATA[Pattern]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>16</wp:term_id>
+  <wp:tag_slug>printing</wp:tag_slug>
+  <wp:tag_name><![CDATA[Printing]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>15</wp:term_id>
+  <wp:tag_slug>repetition</wp:tag_slug>
+  <wp:tag_name><![CDATA[Repetition]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>13</wp:term_id>
+  <wp:tag_slug>rhythm</wp:tag_slug>
+  <wp:tag_name><![CDATA[Rhythm]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>12</wp:term_id>
+  <wp:tag_slug>scale</wp:tag_slug>
+  <wp:tag_name><![CDATA[Scale]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>5</wp:term_id>
+  <wp:tag_slug>space</wp:tag_slug>
+  <wp:tag_name><![CDATA[Space]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>10</wp:term_id>
+  <wp:tag_slug>texture</wp:tag_slug>
+  <wp:tag_name><![CDATA[Texture]]></wp:tag_name>
+</wp:tag>
+<wp:tag>
+  <wp:term_id>2</wp:term_id>
+  <wp:tag_slug>typography</wp:tag_slug>
+  <wp:tag_name><![CDATA[Typography]]></wp:tag_name>
+</wp:tag>
+<wp:term>
+  <wp:term_id>19</wp:term_id>
+  <wp:term_taxonomy>wp_theme</wp:term_taxonomy>
+  <wp:term_slug>chhaap-theme</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[chhaap-theme]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>17</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>colour</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Colour]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>7</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>composition</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Composition]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>18</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>contrast</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Contrast]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>6</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>cropping</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Cropping]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>11</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>direction</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Direction]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>14</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>grids</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Grids]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>8</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>hierarchy</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Hierarchy]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>9</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>menus</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Menus]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>3</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>numbers</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Numbers]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>4</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>pattern</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Pattern]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>16</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>printing</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Printing]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>15</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>repetition</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Repetition]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>13</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>rhythm</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Rhythm]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>12</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>scale</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Scale]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>5</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>space</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Space]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>10</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>texture</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Texture]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>2</wp:term_id>
+  <wp:term_taxonomy>post_tag</wp:term_taxonomy>
+  <wp:term_slug>typography</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Typography]]></wp:term_name>
+</wp:term>
+<wp:term>
+  <wp:term_id>1</wp:term_id>
+  <wp:term_taxonomy>category</wp:term_taxonomy>
+  <wp:term_slug>uncategorized</wp:term_slug>
+  <wp:term_parent/>
+  <wp:term_name><![CDATA[Uncategorized]]></wp:term_name>
+</wp:term>
+<generator>https://wordpress.org/?v=7.2</generator>
+<item>
+  <title><![CDATA[Mango season price list]]></title>
+  <link>https://chhaap.example/mango-season-price-list/</link>
+  <pubDate>Tue, 08 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/mango-season-price-list/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A fruit seller with one marker and a piece of cardboard solves a hard layout problem every morning: many items, many numbers, no time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Put the number first</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>People at a market already know what a mango looks like. What they are scanning for is the price, so the number gets the size and the weight, and the variety sits beside it in a lighter hand.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Line up the digits</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>In a price list the eye runs down, not across. Right-align the figures and use lining numerals of equal width, so 90 and 120 can be compared without reading either one.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>If the reader has to look twice to find the price, the list is decoration.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>On the web this is one CSS property: font-variant-numeric set to tabular-nums. It costs nothing and it fixes every pricing table you will ever build.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[A fruit seller with one marker and a piece of cardboard solves a hard layout problem every morning: many items, many numbers, no time.]]></excerpt:encoded>
+  <wp:post_id>49</wp:post_id>
+  <wp:post_date>2026-12-08 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-08 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-08 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-08 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>mango-season-price-list</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="numbers"><![CDATA[Numbers]]></category>
+  <category domain="post_tag" nicename="typography"><![CDATA[Typography]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:5:"haldi";s:6:"layout";s:4:"foot";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[Why the jali works]]></title>
+  <link>https://chhaap.example/why-the-jali-works/</link>
+  <pubDate>Thu, 10 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/why-the-jali-works/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A jali is a stone screen with most of the stone taken away. It lets in air and keeps out glare, and it does both with holes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The gaps are the design</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Look at a jali against the sky and you see stars. Look at it against a dark room and you see the frame around them. Neither one is the background. That is what designers mean by active negative space.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Repeat, then stop</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A single star is an ornament. Forty of them on a strict grid become a surface. The grid does the work, so the unit can stay simple.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Remove material until the shape that is left does two jobs.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Try it on a card layout. Take away the borders and let the spacing hold the groups together. If it falls apart, the spacing was never doing anything.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[A jali is a stone screen with most of the stone taken away. It lets in air and keeps out glare, and it does both with holes.]]></excerpt:encoded>
+  <wp:post_id>50</wp:post_id>
+  <wp:post_date>2026-12-10 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-10 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-10 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-10 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>why-the-jali-works</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="pattern"><![CDATA[Pattern]]></category>
+  <category domain="post_tag" nicename="space"><![CDATA[Space]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:7:"aasmani";s:6:"layout";s:4:"head";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[Half a sun is enough]]></title>
+  <link>https://chhaap.example/half-a-sun-is-enough/</link>
+  <pubDate>Sat, 12 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/half-a-sun-is-enough/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Draw a full sun in the middle of a poster and it is a circle. Cut it with the edge of the page and it is a sunrise.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Let the viewer finish it</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A cropped shape makes the page feel larger than it is, because the eye carries on past the edge. The whole sun shows you everything and leaves you nothing to do.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Crop with a reason</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Cut through the middle of a form, never close to its edge. A sliver missing looks like a mistake. Half missing looks like a decision.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The same rule holds for photographs in a hero section. Go closer than feels comfortable, then check it on a phone, where the crop will change again.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[Draw a full sun in the middle of a poster and it is a circle. Cut it with the edge of the page and it is a sunrise.]]></excerpt:encoded>
+  <wp:post_id>51</wp:post_id>
+  <wp:post_date>2026-12-12 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-12 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-12 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-12 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>half-a-sun-is-enough</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="composition"><![CDATA[Composition]]></category>
+  <category domain="post_tag" nicename="cropping"><![CDATA[Cropping]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:6:"kesari";s:6:"layout";s:4:"foot";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[How to read a chai stall]]></title>
+  <link>https://chhaap.example/how-to-read-a-chai-stall/</link>
+  <pubDate>Mon, 14 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/how-to-read-a-chai-stall/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>The best menu in the city has five items, one price column and no logo. Everyone in the queue has read it before they reach the front.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">One thing is loudest</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Chai is the biggest word on the board because it is what nine people out of ten came for. Everything else is set smaller, in the order it is asked for.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Distance decides the size</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A board is read from across a road, a menu card from an arm away, a phone from closer still. Start by asking how far away the reader is standing. The type size follows from that.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Rank the items before you style them.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>When a homepage feels noisy, write its contents as a stall board. If you cannot choose the biggest word, the problem is not the CSS.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[The best menu in the city has five items, one price column and no logo. Everyone in the queue has read it before they reach the front.]]></excerpt:encoded>
+  <wp:post_id>52</wp:post_id>
+  <wp:post_date>2026-12-14 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-14 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-14 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-14 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>how-to-read-a-chai-stall</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="hierarchy"><![CDATA[Hierarchy]]></category>
+  <category domain="post_tag" nicename="menus"><![CDATA[Menus]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:4:"paan";s:6:"layout";s:4:"foot";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[Rain over the Vishwamitri]]></title>
+  <link>https://chhaap.example/rain-over-the-vishwamitri/</link>
+  <pubDate>Wed, 16 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/rain-over-the-vishwamitri/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Rain has no outline. You draw it by drawing its direction, and the whole picture leans.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Diagonals move</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Horizontal lines rest and vertical lines stand. A diagonal is falling, so it is the quickest way to put motion in a still image.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Let the texture fade</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A halftone sky gets its grey from dots that shrink as they go down the page. One ink, no transparency, and it prints on anything.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The browser version of that trick is a repeating radial gradient under a mask. It weighs a few bytes, where a photograph of the same sky weighs a few hundred kilobytes.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[Rain has no outline. You draw it by drawing its direction, and the whole picture leans.]]></excerpt:encoded>
+  <wp:post_id>53</wp:post_id>
+  <wp:post_date>2026-12-16 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-16 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-16 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-16 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>rain-over-the-vishwamitri</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="direction"><![CDATA[Direction]]></category>
+  <category domain="post_tag" nicename="texture"><![CDATA[Texture]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:4:"kora";s:6:"layout";s:4:"foot";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[Steps down to the water]]></title>
+  <link>https://chhaap.example/steps-down-to-the-water/</link>
+  <pubDate>Fri, 18 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/steps-down-to-the-water/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A stepwell is a building that goes down. Each level repeats the one above it, a little narrower, until you reach the water.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">A scale is a staircase</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Good type scales work the same way. Pick one ratio and use it for every step, and the headings, text and captions look related even when their sizes are far apart.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Give people a landing</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Long stairs have landings so you can stop. Long pages need them too: a pull quote, a picture, a change of width. Place one wherever a reader might want to leave.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Choose the ratio once. After that, only choose the step.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>In a WordPress block theme the scale lives in theme.json. Five sizes are usually enough, and every template then draws from the same five.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[A stepwell is a building that goes down. Each level repeats the one above it, a little narrower, until you reach the water.]]></excerpt:encoded>
+  <wp:post_id>54</wp:post_id>
+  <wp:post_date>2026-12-18 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-18 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-18 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-18 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>steps-down-to-the-water</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="rhythm"><![CDATA[Rhythm]]></category>
+  <category domain="post_tag" nicename="scale"><![CDATA[Scale]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:6:"kesari";s:6:"layout";s:4:"head";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[Garba is a grid]]></title>
+  <link>https://chhaap.example/garba-is-a-grid/</link>
+  <pubDate>Sun, 20 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/garba-is-a-grid/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>From inside the circle it is a crowd. From a rooftop it is a diagram: rings within rings, each one turning at its own speed.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Grids do not have to be square</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A radial grid has a centre, a set of rings and a number of folds. Fix those three and you can place anything on it, and it will look like it belongs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Vary one thing at a time</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Hold the spacing and change the shape. Hold the shape and change the ink. When everything changes at once the rhythm is gone, and the eye has nothing to follow.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>To build one in CSS, set the angle as a custom property on each child and rotate around a shared transform-origin. Eight elements are enough for a wheel.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[From inside the circle it is a crowd. From a rooftop it is a diagram: rings within rings, each one turning at its own speed.]]></excerpt:encoded>
+  <wp:post_id>55</wp:post_id>
+  <wp:post_date>2026-12-20 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-20 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-20 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-20 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>garba-is-a-grid</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="grids"><![CDATA[Grids]]></category>
+  <category domain="post_tag" nicename="repetition"><![CDATA[Repetition]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:5:"haldi";s:6:"layout";s:4:"head";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[Two inks make three colours]]></title>
+  <link>https://chhaap.example/two-inks-make-three-colours/</link>
+  <pubDate>Tue, 22 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/two-inks-make-three-colours/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Print pink, let it dry, then print blue on top. Where they meet you get a third colour that nobody paid for.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Overprint is free</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Small presses charge by the plate, so a two-ink job is the cheap one. The overlap was a side effect at first. Designers kept it because it looks better than a flat third ink.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">It works on screens too</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The browser calls it mix-blend-mode: multiply. Every poster on this site is built from two plates and one sheet of coloured paper, and the dark shapes you see are where the plates cross.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>A limit you choose early saves a hundred decisions later.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Try your next graphic with two colours. If it only works with six, the composition is leaning on them.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[Print pink, let it dry, then print blue on top. Where they meet you get a third colour that nobody paid for.]]></excerpt:encoded>
+  <wp:post_id>56</wp:post_id>
+  <wp:post_date>2026-12-22 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-22 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-22 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-22 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>two-inks-make-three-colours</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="colour"><![CDATA[Colour]]></category>
+  <category domain="post_tag" nicename="printing"><![CDATA[Printing]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:4:"jali";s:5:"paper";s:6:"gulabi";s:6:"layout";s:4:"foot";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[Kites need two colours]]></title>
+  <link>https://chhaap.example/kites-need-two-colours/</link>
+  <pubDate>Thu, 24 Dec 2026 03:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/kites-need-two-colours/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>On 14 January the sky over Vadodara fills with paper. The kites you can follow from a rooftop are the ones split into two flat colours.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Contrast beats detail</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>At two hundred metres a drawing on a kite is a smudge. A diagonal split between a light half and a dark half still reads, and you can tell which way it is turning.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Squint at it</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Shrink your design to the size of a thumbnail, or step back and half close your eyes. Whatever survives is your design. Whatever vanishes was only visible to you.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Design for the distance, then add the detail for whoever comes closer.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Look at the wall on the home page from across the room and see which posters you can still read.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[On 14 January the sky over Vadodara fills with paper. The kites you can follow from a rooftop are the ones split into two flat colours.]]></excerpt:encoded>
+  <wp:post_id>57</wp:post_id>
+  <wp:post_date>2026-12-24 09:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-24 03:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-24 09:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-24 03:30:00</wp:post_modified_gmt>
+  <wp:comment_status>open</wp:comment_status>
+  <wp:ping_status>open</wp:ping_status>
+  <wp:post_name>kites-need-two-colours</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+  <category domain="post_tag" nicename="colour"><![CDATA[Colour]]></category>
+  <category domain="post_tag" nicename="contrast"><![CDATA[Contrast]]></category>
+  <category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+  <wp:postmeta>
+    <wp:meta_key>_pingme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_encloseme</wp:meta_key>
+    <wp:meta_value><![CDATA[1]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>chhaap_design</wp:meta_key>
+    <wp:meta_value><![CDATA[a:5:{s:5:"title";s:0:"";s:4:"seed";i:0;s:5:"motif";s:0:"";s:5:"paper";s:7:"aasmani";s:6:"layout";s:4:"foot";}]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+<item>
+  <title><![CDATA[About]]></title>
+  <link>https://chhaap.example/about/</link>
+  <pubDate>Tue, 08 Dec 2026 02:30:00 +0000</pubDate>
+  <dc:creator>admin</dc:creator>
+  <guid isPermaLink="false">https://chhaap.example/about/</guid>
+  <description/>
+  <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Chhaap is a WordPress theme and plugin that give every post a printed poster. You write the title. The plugin reads it, picks artwork that fits, sets the words in heavy type and prints the sheet in two inks.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What it does with a title</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Each line of the headline is stretched to the full width of the sheet, the way a letterpress printer fills a handbill. Three widths of the same typeface are tried against each other until the lines fill the space evenly.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Where the artwork comes from</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Nothing here is a photo or a stock illustration. Kites, stepwells, umbrellas and glasses of chai are drawn in code from the post itself, so the same post always gives the same poster.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What you can take away</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Every post has its poster in four sizes, as PNG for social media and as SVG for print. The SVG has its text converted to outlines, so it opens correctly on any computer.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+  <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+  <wp:post_id>58</wp:post_id>
+  <wp:post_date>2026-12-08 08:00:00</wp:post_date>
+  <wp:post_date_gmt>2026-12-08 02:30:00</wp:post_date_gmt>
+  <wp:post_modified>2026-12-08 08:00:00</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-08 02:30:00</wp:post_modified_gmt>
+  <wp:comment_status>closed</wp:comment_status>
+  <wp:ping_status>closed</wp:ping_status>
+  <wp:post_name>about</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_parent>0</wp:post_parent>
+  <wp:menu_order>0</wp:menu_order>
+  <wp:post_type>page</wp:post_type>
+  <wp:post_password/>
+  <wp:is_sticky>0</wp:is_sticky>
+</item>
+  </channel>
+</rss>

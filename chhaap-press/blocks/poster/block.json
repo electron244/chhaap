@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "chhaap/poster",
+	"version": "1.0.0",
+	"title": "Poster",
+	"category": "media",
+	"icon": "format-image",
+	"description": "The printed poster for this post.",
+	"textdomain": "chhaap-press",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"format": { "type": "string", "default": "portrait" },
+		"linked": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "chhaap-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

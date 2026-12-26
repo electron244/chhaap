@@ -1,0 +1,13 @@
+.wp-block-chhaap-poster {
+	margin: 0;
+}
+
+.wp-block-chhaap-poster a {
+	display: block;
+}
+
+.wp-block-chhaap-poster img {
+	display: block;
+	width: 100%;
+	height: auto;
+}

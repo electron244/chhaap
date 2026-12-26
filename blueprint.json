@@ -1,0 +1,64 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Chhaap",
+		"description": "A WordPress theme and plugin that print a poster for every post.",
+		"author": "electron244"
+	},
+	"landingPage": "/",
+	"login": true,
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "Chhaap",
+				"blogdescription": "Every post is a poster",
+				"permalink_structure": "/%postname%/",
+				"timezone_string": "Asia/Kolkata"
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "git:directory",
+				"url": "https://github.com/electron244/chhaap",
+				"ref": "main",
+				"refType": "branch",
+				"path": "chhaap-press"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "chhaap-press"
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/electron244/chhaap",
+				"ref": "main",
+				"refType": "branch",
+				"path": "chhaap-theme"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "chhaap-theme"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; foreach ( get_posts( array( 'post_type' => array( 'post', 'page' ), 'post_status' => 'any', 'numberposts' => -1 ) ) as $post ) { wp_delete_post( $post->ID, true ); }"
+		},
+		{
+			"step": "importWxr",
+			"file": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/electron244/chhaap/main/demo/content.xml"
+			}
+		}
+	]
+}

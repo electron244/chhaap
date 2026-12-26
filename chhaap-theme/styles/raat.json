@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Raat",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "sheet", "name": "Sheet", "color": "#171a4a" },
+				{ "slug": "ink", "name": "Ink", "color": "#e4e9ff" },
+				{ "slug": "panel", "name": "Panel", "color": "#2a2f70" },
+				{ "slug": "rani", "name": "Rani", "color": "#d90f50" }
+			]
+		}
+	}
+}

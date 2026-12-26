@@ -1,0 +1,51 @@
+.wp-block-chhaap-formats {
+	--height: clamp(150px, 22vw, 260px);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2.5rem 2rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wp-block-chhaap-formats li {
+	flex: 0 1 auto;
+	max-width: 100%;
+}
+
+.wp-block-chhaap-formats img {
+	display: block;
+	width: calc(var(--height) * var(--ratio));
+	max-width: 100%;
+	height: auto;
+	box-shadow: 0 1px 0 rgb(0 0 0 / 0.18), 0 10px 24px -12px rgb(0 0 0 / 0.45);
+}
+
+.chhaap-format {
+	display: grid;
+	gap: 0.1rem;
+	margin-top: 0.9rem;
+	line-height: 1.35;
+}
+
+.chhaap-format-files {
+	display: flex;
+	gap: 0.5rem;
+	margin-top: 0.5rem;
+}
+
+.chhaap-format-files a {
+	display: grid;
+	place-items: center;
+	min-width: 3.4rem;
+	min-height: 2.5rem;
+	border: 2px solid currentcolor;
+	color: inherit;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.chhaap-format-files a:hover {
+	background: var(--chhaap-key, #1b2a8f);
+	color: var(--chhaap-paper, #fff);
+}

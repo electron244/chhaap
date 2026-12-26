@@ -1,0 +1,32 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+	<!-- wp:chhaap/press {"align":"wide"} /-->
+
+	<!-- wp:heading {"align":"wide","className":"wall-title"} -->
+	<h2 class="wp-block-heading alignwide wall-title">Read the wall</h2>
+	<!-- /wp:heading -->
+
+	<!-- wp:query {"queryId":1,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false},"align":"full","layout":{"type":"default"}} -->
+	<div class="wp-block-query alignfull">
+		<!-- wp:post-template {"className":"wall has-lead"} -->
+		<!-- wp:chhaap/poster /-->
+		<!-- /wp:post-template -->
+
+		<!-- wp:query-pagination {"className":"wall-pages","layout":{"type":"flex","justifyContent":"space-between"}} -->
+		<!-- wp:query-pagination-previous {"label":"Newer posters"} /-->
+		<!-- wp:query-pagination-next {"label":"Older posters"} /-->
+		<!-- /wp:query-pagination -->
+
+		<!-- wp:query-no-results -->
+		<!-- wp:paragraph {"className":"wall-empty"} -->
+		<p class="wall-empty">Nothing is printed here yet. Publish a post and its poster goes up on this wall.</p>
+		<!-- /wp:paragraph -->
+		<!-- /wp:query-no-results -->
+	</div>
+	<!-- /wp:query -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

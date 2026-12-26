@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "chhaap/press",
+	"version": "1.0.0",
+	"title": "Poster press",
+	"category": "widgets",
+	"icon": "printer",
+	"description": "Visitors type a headline and watch it get printed.",
+	"textdomain": "chhaap-press",
+	"attributes": {
+		"heading": { "type": "string", "default": "Type a headline. It prints itself." },
+		"title": { "type": "string", "default": "Kites over Vadodara" }
+	},
+	"supports": {
+		"html": false,
+		"interactivity": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "chhaap-editor",
+	"viewScriptModule": "chhaap-press-view",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

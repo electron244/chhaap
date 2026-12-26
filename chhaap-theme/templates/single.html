@@ -1,0 +1,38 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+	<!-- wp:group {"align":"wide","className":"story","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide story">
+		<!-- wp:chhaap/poster {"linked":false} /-->
+
+		<!-- wp:group {"tagName":"article","className":"story-text","layout":{"type":"default"}} -->
+		<article class="wp-block-group story-text">
+			<!-- wp:post-title {"level":1} /-->
+
+			<!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"format":"j F Y","fontSize":"small"} /-->
+
+			<!-- wp:post-content {"layout":{"type":"default"}} /-->
+
+			<!-- wp:post-terms {"term":"post_tag","separator":" ","fontSize":"small"} /-->
+		</article>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:heading {"align":"wide","className":"wall-title"} -->
+	<h2 class="wp-block-heading alignwide wall-title">Take this poster</h2>
+	<!-- /wp:heading -->
+
+	<!-- wp:chhaap/formats {"align":"wide"} /-->
+
+	<!-- wp:group {"tagName":"nav","align":"wide","className":"story-nav","ariaLabel":"Posts","layout":{"type":"flex","justifyContent":"space-between"}} -->
+	<nav class="wp-block-group alignwide story-nav" aria-label="Posts">
+		<!-- wp:post-navigation-link {"type":"previous","label":"Older","showTitle":true} /-->
+		<!-- wp:post-navigation-link {"label":"Newer","showTitle":true} /-->
+	</nav>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
